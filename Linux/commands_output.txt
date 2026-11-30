@@ -1,0 +1,58 @@
+=== ls -la ~ ===
+total 92
+drwxr-x--- 8 bigu bigu  4096 Nov 30 16:45 .
+drwxr-xr-x 3 root root  4096 Oct  7 01:00 ..
+-rw------- 1 bigu bigu 30322 Nov 25 14:44 .bash_history
+-rw-r--r-- 1 bigu bigu   220 Oct  7 01:00 .bash_logout
+-rw-r--r-- 1 bigu bigu  3771 Oct  7 01:00 .bashrc
+drwxr-x--- 4 bigu bigu  4096 Oct  7 01:03 .cache
+drwxr-x--- 4 bigu bigu  4096 Oct 21 14:32 .config
+-rw-r--r-- 1 bigu bigu    75 Nov 22 10:52 .gitconfig
+-rw------- 1 bigu bigu    20 Nov 24 20:08 .lesshst
+drwx------ 3 bigu bigu  4096 Oct  7 05:13 .local
+-rw-rw-r-- 1 bigu bigu     0 Nov 30 16:45 .motd_shown
+-rw-r--r-- 1 bigu bigu   807 Oct  7 01:00 .profile
+drwxr-xr-x 8 bigu bigu  4096 Nov 30 16:45 DeveloperPortfolio
+-rw-r--r-- 1 bigu bigu   859 Nov 24 19:27 README.md
+drwxr-xr-x 4 bigu bigu  4096 Nov 15 08:21 cse103_lab
+drwxr-xr-x 3 bigu bigu  4096 Nov 25 05:09 developer-portfolio
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24204 15500 ?        Ss   16:45   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  16:45   0:00 /init
+root           3  0.0  0.0   3680  2216 hvc0     S+   16:45   0:00 init-watcher
+root           8  0.0  0.0   3852  2448 hvc0     Sl+  16:45   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.1  42472 19488 ?        S<s  16:45   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22432 14532 ?        Ss   16:45   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.0  0.1  34804 12184 ?        Ss   16:45   0:00 /usr/lib/systemd/systemd-udevd
+root         109  0.0  0.0   2888  2072 ?        Ss   16:45   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         110  0.0  0.0   4472  3160 ?        Ss   16:45   0:00 /usr/sbin/cron -f -P
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            4.8G     0  4.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            4.8G  4.0K  4.8G   1% /mnt/wsl
+drivers         260G  242G   18G  94% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            4.8G   32K  4.8G   1% /mnt/wslg
+none            4.8G     0  4.8G   0% /usr/lib/wsl/lib
+rootfs          4.8G  3.4M  4.8G   1% /init
+none            4.8G  516K  4.8G   1% /run
+none            4.8G     0  4.8G   0% /run/lock
+none            4.8G     0  4.8G   0% /run/shm
+none            4.8G   80K  4.8G   1% /mnt/wslg/versions.txt
+none            4.8G   80K  4.8G   1% /mnt/wslg/doc
+C:\             260G  242G   18G  94% /mnt/c
+D:\             215G  142G   74G  66% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           4.8G     0  4.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           980M   12K  980M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           9.6Gi       521Mi       9.1Gi       4.1Mi       153Mi       9.1Gi
+Swap:          3.0Gi          0B       3.0Gi
