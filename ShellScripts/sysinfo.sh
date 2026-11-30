@@ -11,7 +11,8 @@ echo "=================================================="
 CPU_MODEL=$(lscpu | grep "Model name:" | sed 's/Model name:[ \t]*//')
 CPU_CORES=$(nproc)
 echo "CPU Model : $CPU_MODEL"
-echo "CPU Cores : $CPU_CORES"
+echo "Physical Cores : $(lscpu -p=CORE,SOCKET | grep -v "^#" | sort -u | wc -l)"
+echo "Logical CPUs : $CPU_CORES"
 
 echo -n "Memory    : "
 free -h | awk '/^Mem:/ {print "Total: " $2 " | Used: " $3}'

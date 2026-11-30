@@ -11,7 +11,17 @@
 
 ## Binary Number Representation
 
-### 1. Decimal `75` to Binary (Repeated Division by 2)
+### Decimal 75 to Binary (Positional Weight Method)
+
+75 = 64 + 8 + 2 + 1
+
+75 = (1 × 2^6) + (0 × 2^5) + (0 × 2^4)
+   + (1 × 2^3) + (0 × 2^2) + (1 × 2^1)
+   + (1 × 2^0)
+
+Therefore, 75 (decimal) = 1001011 (binary).
+
+### Decimal `75` to Binary (Repeated Division by 2)
 - `75 ÷ 2 = 37` remainder **1**
 - `37 ÷ 2 = 18` remainder **1**
 - `18 ÷ 2 = 9` remainder **0**
@@ -22,7 +32,7 @@
 
 Reading the remainders from bottom to top: **`75` (decimal) = `1001011` (binary)**.
 
-### 2. Binary `110101` to Decimal (Positional Weight Method)
+### Binary `110101` to Decimal (Positional Weight Method)
 `(1 × 2^5) + (1 × 2^4) + (0 × 2^3) + (1 × 2^2) + (0 × 2^1) + (1 × 2^0)`  
 `= 32 + 16 + 0 + 4 + 0 + 1`  
 `= 53`
